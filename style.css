@@ -3,7 +3,7 @@ body {
     padding: 0;
     background-color: black;
     overflow-x: hidden;
-
+    cursor: pointer;
 }
 
 .container {
@@ -13,14 +13,11 @@ body {
     z-index: 1;
 }
 
-
-
 .logo img {
     width: 150px;
     height: 80px;
-    margin: 15px 0px 0px 50px;
+    margin: 15px 0 0 50px;
 }
-
 
 .nav-link li {
     list-style: none;
@@ -34,8 +31,8 @@ body {
     font-size: 22px;
 }
 
-.main {
-    position: relative;
+.nav-link a:hover {
+    color: red;
 }
 
 .nav-bar ul {
@@ -44,25 +41,18 @@ body {
     top: 29px;
 }
 
-.nav-link a:hover {
-    color: red;
-}
-
-
 .cart img {
     position: absolute;
     top: 28px;
     right: 220px;
     width: 60px;
     height: 60px;
-
 }
 
 .head-btn {
     position: absolute;
     top: 26px;
     right: 55px;
-
 }
 
 .head-btn button {
@@ -75,37 +65,32 @@ body {
     font-size: 15px;
 }
 
-.head-btn i {
-    color: #ff0000;
-    margin-left: 3px;
-    border-radius: 50%;
-    background-color: white;
-    padding: 8px 6px 8px 8px;
-}
-
 .head-btn button:hover {
     color: red;
     background-color: #20201c;
 }
 
+.head-btn i {
+    color: #ff0000;
+    margin-left: 3px;
+    border-radius: 50%;
+    background-color: white;
+    padding: 8px 6px;
+}
+
 .logo-img {
     width: 100%;
     height: 600px;
-    position: relative;
-    top: 100px;
+    /* position: relative;
+    top: 100px; */
+    margin-top: 100px;
 }
 
+/* CATEGORY SECTION */
 .container2 {
     width: 1180px;
-    margin: 0 auto;
-    position: relative;
-    top: 180px;
-}
-
-
-.popuimg {
-    width: 350px;
-    margin: 0 auto;
+    margin: 120px auto;
+   
 }
 
 .popuimg span {
@@ -114,56 +99,34 @@ body {
     color: white;
 }
 
-
 .popuimg1,
 .popuimg2,
 .popuimg3,
 .popuimg4,
 .popuimg5 {
-    background-color: #ffbf00;
     width: 220px;
     height: 350px;
     margin-left: 10px;
+    background-position: center;
+    background-size: cover;
+    display: inline-block;
+    margin-top: 40px;
+    cursor: pointer;
 }
 
-.popuimg1 {
-    background-image: url(assets/categ1.webp);
-    background-position: center;
-}
-
-.popuimg2 {
-    background-image: url(assets/categ2.webp);
-    background-position: center;
-}
-
-.popuimg3 {
-    background-image: url(assets/categ3.webp);
-    background-position: center;
-}
-
-.popuimg4 {
-    background-image: url(assets/categ4.webp);
-    background-position: center;
-}
-
-.popuimg5 {
-    background-image: url(assets/categ5.webp);
-    background-position: center;
-}
+.popuimg1 { background-image: url(assets/categ1.webp); }
+.popuimg2 { background-image: url(assets/categ2.webp); }
+.popuimg3 { background-image: url(assets/categ3.webp); }
+.popuimg4 { background-image: url(assets/categ4.webp); }
+.popuimg5 { background-image: url(assets/categ5.webp); }
 
 .popuimg1:hover,
 .popuimg2:hover,
 .popuimg3:hover,
 .popuimg4:hover,
 .popuimg5:hover {
-    box-shadow: rgba(226, 234, 243, 0.479) 0px 1px 2px 0px, rgba(231, 247, 255, 0.356) 0px 2px 6px 2px;
-    border: 1.6px solid rgb(255, 255, 255);
-}
-
-
-.popumain div {
-    display: inline-block;
-    margin-top: 40px;
+    box-shadow: rgba(231, 247, 255, 0.4) 0px 2px 6px;
+    border: 1.6px solid white;
 }
 
 .popupar div {
@@ -176,12 +139,11 @@ body {
     font-weight: 600;
 }
 
+/* VALUE MEAL */
 .valuemeal {
-    position: relative;
-    top: 290px;
-    clear: both;
     width: 1340px;
-    margin: 0 auto;
+    margin: 130px auto;
+    
 }
 
 .valueimg {
@@ -198,70 +160,71 @@ body {
     height: 500px;
     background-color: #1a1915;
     float: right;
-    cursor: pointer;
 }
 
 .valueparm {
-
     width: 600px;
     height: 400px;
     position: relative;
     left: 35px;
     top: 60px;
+    color: white;
 }
 
-.valueparm h4{
+.valueparm h4,
+.meunpara h4 {
     font-size: 25px;
     letter-spacing: 3px;
     color: #ff0000;
-    text-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    text-shadow: rgba(99,99,99,0.2) 0px 2px 8px;
 }
 
-.valueparm h2{
+.valueparm h2,
+.meunpara h2 {
     color: white;
     font-size: 45px;
-    line-height: 0px;
-
 }
 
-
-.valueparm p {
+.valueparm p,
+.meunpara p {
     font-size: 19px;
     line-height: 30px;
     color: white;
-    margin-top: 50px;
 }
 
-.valueparm button {
+.valueparm button,
+.meunpara button {
     background-color: #1a1915;
     padding: 10px 40px;
     border-radius: 30px;
     border: 1px solid white;
-    font-weight: bolder;
+    font-weight: bold;
     color: white;
     margin-top: 25px;
 }
 
-.valueparm button i {
+.valueparm button i,
+.meunpara button i {
     color: #ff0000;
     margin-left: 6px;
     border-radius: 50%;
     background-color: white;
-    padding: 8px 6px 8px 8px;
-
+    padding: 8px 6px;
 }
 
+/* DEALS SECTION */
 .container3 {
-    clear: both;
-    position: relative;
-    top: 400px;
     width: 1100px;
     color: white;
-    margin: 0 auto;
+    margin:  auto;
+    clear: both;
+    position: relative;
+    top: 130px;
 }
 
-.container3 h1 {
-    text-align: center;
+.container3 img {
+    width: 350px;
+    height: 250px;
 }
 
 .dealmain1 div,
@@ -269,14 +232,7 @@ body {
     display: inline-block;
     margin-left: 10px;
     margin-bottom: 25px;
-    overflow: hidden;
     cursor: pointer;
-}
-
-
-.container3 img {
-    width: 350px;
-    height: 250px;
 }
 
 .dealmain1 button,
@@ -301,14 +257,14 @@ body {
     box-shadow: rgba(226, 234, 243, 0.479) 0px 1px 2px 0px, rgba(231, 247, 255, 0.356) 0px 2px 6px 2px;
 }
 
+/* MENU SECTION */
 .menumain {
     background-color: #1a1915;
-    clear: both;
-    width: 1350px;
+    width: 100%;
     height: 650px;
-    position: relative;
-    top: 450px;
-    margin: 0 auto;
+    margin: 210px auto;
+    /* position: relative;
+    top: 450px; */
 }
 
 .menumain1 {
@@ -316,7 +272,7 @@ body {
     height: 560px;
     margin: 0 auto;
     position: relative;
-    top: 50px;
+    top: 30px;
 }
 
 .menuimg img {
@@ -331,80 +287,35 @@ body {
     position: relative;
     left: 35px;
     top: 20px;
-}
-
-.meunpara p {
-    font-size: 19px;
-    line-height: 30px;
     color: white;
 }
 
-.meunpara h4{
-    font-size: 23px;
-    font-weight: lighter;
-    letter-spacing: 6px;
-    color: #ff0000;
-    text-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
-}
-
-.meunpara h2{
-    color: white;
-    font-size: 45px;
-    line-height: 20px;
-    position: relative;
-    bottom: 12px;
-
-}
-
-.meunpara h3{
-    color: white;
+.meunpara h3 {
     font-size: 24px;
-    line-height: 20px;
-    position: relative;
-    top: 20px;
-
+    margin-top: 20px;
 }
 
-.meunpara button {
-    background-color: #ff0000;
-    padding: 8px 30px;
-    border-radius: 30px;
-    border: none;
-    font-weight: bolder;
-    color: white;
-    margin-top: 40px;
+/* FOOTER */
+footer{
+       background-color: #2b2a28;
 }
-
-.meunpara button i {
-    color: #ff0000;
-    margin-left: 6px;
-    border-radius: 50%;
-    background-color: white;
-    padding: 8px 6px 8px 8px;
-
-}
-
 .container4 {
-    background-color: #1a1915;
-    width: 100%;
-    height: 520px;
-    position: relative;
-    top: 550px;
+    width: 1200px;
+    height: 480px;
     color: white;
-    clear: both;
-    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
 }
+
 
 
 .foot1 {
     width: 500px;
-    position: relative;
-    top: 50px;
-    left: 70px;
-    font-size: 20px;
+    margin-top: 20px;
 }
 
-.foot1 img{
+.foot1 img {
     width: 160px;
     height: 70px;
 }
@@ -412,21 +323,9 @@ body {
 .foot1 p {
     margin-top: 30px;
     line-height: 30px;
-    font-weight: 100;
+    font-size: 20px;
 }
 
-.foot2 {
-    width: 300px;
-    position: absolute;
-    top: 30px;
-    left: 650px;
-}
-
-.foot2 h1 {
-    position: relative;
-    left: 25px;
-
-}
 
 .foot2 ul {
     list-style: none;
@@ -435,6 +334,8 @@ body {
 .foot2 li {
     margin-bottom: 20px;
     font-size: 17px;
+    position: relative;
+   right: 38px;
 }
 
 .foot2 li:hover {
@@ -444,9 +345,7 @@ body {
 
 .foot3 {
     width: 280px;
-    position: absolute;
-    top: 30px;
-    right: 110px;
+    
 }
 
 .foot3 i{
@@ -458,10 +357,12 @@ body {
 }
 
 .foot4 {
-    position: absolute;
-    bottom: 0px;
+    
+    bottom: 0;
     background-color: black;
     width: 100%;
+    text-align: center;
+    padding: 10px 0;
 }
 
 .foot4 P {
